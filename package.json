@@ -1,0 +1,15 @@
+{
+  "name": "wild-horizons",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "a dataset of the worlds most intresting places",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "RamtechStudios",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
